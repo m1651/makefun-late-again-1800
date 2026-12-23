@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late — my five alarms voted: sleep won four to one, and the loser is still ringing."
+LINE = "Sorry I'm late — my five alarms voted on waking me. Sleep won four to one. The dissenter is still ringing."
 
 
 def main():
